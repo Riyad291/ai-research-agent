@@ -1,0 +1,11 @@
+--- Research Output ---
+Timestamp: 2026-11-26 19:18:27
+
+Topic: Multi-agent AI systems
+
+Summary: A multi-agent system (MAS), also called a self-organized system, is a computational system made up of multiple interacting intelligent agents. In the LLM era, multi-agent AI systems (multi-agent LLMs or multi-agentic AI) are architectures in which two or more LLM-powered agents collaborate on tasks that are too complex, large or multi-faceted for a single agent. They split problems into smaller specialized tasks. Popular frameworks include LangGraph, CrewAI and the Microsoft Agent Framework. Applications include financial services. Research aims to improve the scalability, interpretability and resilience of LLM-powered multi-agent systems for real-world deployment.
+
+Sources: Wikipedia (Multi-agent system); web search results on multi-agent AI frameworks and LLM-based multi-agent systems.
+
+Tools used: search, wikipedia, save_text_to_file
+
